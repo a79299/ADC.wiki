@@ -23,3 +23,7 @@ Essas funções são responsáveis por conectar e fechar a conexão com a Base d
 
 ### Parte 4: Visualizar Cliente sem Modificação (visualizar_cliente)
 Essa parte parece ser uma duplicata da função visualizar_cliente com algumas modificações na forma como é chamada. No entanto, a função em si realiza a mesma tarefa de obter e exibir informações sobre um cliente com base no NIF fornecido.
+
+# _**Veiculos**_
+
+# _**Faturas**_
