@@ -1,5 +1,7 @@
 
 
+# _**Menu Principal**_
+
 # _**Base de dados**_
 
 ### Tabelas
@@ -89,8 +91,6 @@ conexao.commit()
 conexao.close()
 
 print("Base de dados criada com sucesso!")
-
-# _**Menu Principal**_
 
 # _**Cliente**_
 
