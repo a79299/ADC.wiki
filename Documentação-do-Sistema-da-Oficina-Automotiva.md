@@ -217,7 +217,7 @@ def Menu_Clientes():
 ### Parte 2: Operações de Clientes (adicionar_cliente, visualizar_cliente, atualizar_cliente, eliminar_cliente)
 Essas funções realizam operações específicas relacionadas aos clientes e interagem com a Base de dados SQLite. Aqui está uma breve descrição de cada função:
 
-adicionar_cliente: Solicita informações do utilizador para adicionar um novo cliente ao banco de dados.
+- `adicionar_cliente`: Solicita informações do utilizador para adicionar um novo cliente ao banco de dados.
 
 ```
 def adicionar_cliente():
@@ -252,7 +252,7 @@ def adicionar_cliente():
         fechar_conexao(conexao, cursor)
 ```
 
-visualizar_cliente: Obtém informações de um cliente com base no NIF (Número de Identificação Fiscal) fornecido e exibe essas informações.
+- `visualizar_cliente`: Obtém informações de um cliente com base no NIF (Número de Identificação Fiscal) fornecido e exibe essas informações.
 
 ```
 def obter_cliente(nif):
@@ -310,7 +310,7 @@ def visualizar_cliente(nif):
         print(f"Password: {cliente[6]}")
 ```
 
-atualizar_cliente: Permite ao utilizador atualizar as informações de um cliente específico com base no NIF fornecido.
+- `atualizar_cliente`: Permite ao utilizador atualizar as informações de um cliente específico com base no NIF fornecido.
 
 ```
 def atualizar_cliente(nif):
@@ -363,7 +363,7 @@ def atualizar_cliente(nif):
         fechar_conexao(conexao, cursor)
 ```
 
-eliminar_cliente: Permite ao utilizador excluir um cliente com base no NIF fornecido, solicitando confirmação antes da exclusão.
+- `eliminar_cliente`: Permite ao utilizador excluir um cliente com base no NIF fornecido, solicitando confirmação antes da exclusão.
 
 ```
 def eliminar_cliente(nif):
