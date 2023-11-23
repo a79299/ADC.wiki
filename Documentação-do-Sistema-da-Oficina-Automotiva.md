@@ -91,7 +91,7 @@ print("Base de dados criada com sucesso!")
 ```
 
 # _**Menu Principal**_
-Foi criado um Menu principal para uma melhor organização e facilidade de acesso nas abas apresentadas no menu!
+Foi criado um `Menu principal` para uma melhor organização e facilidade de acesso nas abas apresentadas no menu!
 ```
 import sqlite3
 from Clientes import *
@@ -406,9 +406,71 @@ def eliminar_cliente(nif):
 
 ### Parte 3: Conexão com a Base de Dados (conectar_banco_dados, fechar_conexao)
 Essas funções são responsáveis por conectar e fechar a conexão com a Base de dados SQLite. Elas são chamadas dentro das funções relacionadas às operações de clientes para garantir que a conexão seja adequadamente gerida.
+```
+def conectar_banco_dados():
+    """
+    Conexão a base de dados
 
+    :return: Retorna uma conexão com a Base de dados SQLite.
+
+    :rtype: sqlite3.Connection
+    """
+    return sqlite3.connect('database.db')
+
+def fechar_conexao(conexao, cursor=None):
+    """
+    Fecha conexão base de dados
+
+    :param conexao: Conexão com a Base de dados.
+
+    :type conexao: sqlite3.Connection
+
+    :param cursor: Cursor para executar consultas na Base de dados, defaults to None.
+
+    :type cursor: sqlite3.Cursor, optional
+    """
+    if cursor:
+        cursor.close()
+    if conexao:
+        conexao.close()
+```
 ### Parte 4: Visualizar Cliente sem Modificação (visualizar_cliente)
 Essa parte parece ser uma duplicata da função visualizar_cliente com algumas modificações na forma como é chamada. No entanto, a função em si realiza a mesma tarefa de obter e exibir informações sobre um cliente com base no NIF fornecido.
+
+```
+def visualizar_cliente_menu():
+    """
+    Solicita o NIF do cliente e exibe suas informações
+
+    :raises sqlite3.Error: Se ocorrer um erro durante a execução da consulta SQL
+    """
+    try:
+        nif_cliente = input("Digite o seu NIF: ")
+        conexao = conectar_banco_dados()
+        cursor = conexao.cursor()
+
+        consulta = "SELECT * FROM clientes WHERE nif = ?"
+        cursor.execute(consulta, (nif_cliente,))
+        cliente = cursor.fetchone()
+
+        if not cliente:
+            print(f"Nenhum cliente encontrado com NIF {nif_cliente}.")
+        else:
+            print("\nInformações do Cliente:")
+            print(f"Nome: {cliente[1]}")
+            print(f"Apelido: {cliente[2]}")
+            print(f"Telefone: {cliente[3]}")
+            print(f"Data de Nascimento: {cliente[4]}")
+            print(f"NIF: {cliente[0]}")
+            print(f"E-mail: {cliente[5]}")
+            print(f"Password: {cliente[6]}")
+
+    except sqlite3.Error as erro:
+        print(f"Erro ao visualizar cliente: {erro}")
+
+    finally:
+        fechar_conexao(conexao, cursor)
+```
 
 # _**Veiculos**_
 
