@@ -28,8 +28,6 @@ Essa parte parece ser uma duplicata da função visualizar_cliente com algumas m
 
 # _**Faturas**_
 
-# Faturas
-
 ## Parte 1: Menu de Faturas (Menu_Faturas)
 
 Esta parte do código representa o menu secundário do programa, permitindo ao utilizador interagir com operações relacionadas a faturas, como criar, visualizar, editar e eliminar. O loop while mantém o programa em execução até que o utilizador escolha a opção "0" para sair.
