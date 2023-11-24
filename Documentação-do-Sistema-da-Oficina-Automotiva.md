@@ -545,14 +545,7 @@ Remove uma fatura com base no número da fatura fornecida.
 
 - `numero_fatura`: Número da fatura a ser removida
 
-## Parte 3: Conexão com a Base de Dados (conectar_banco_dados, fechar_conexao)
-
-Essas funções são responsáveis por conectar e fechar a conexão com a base de dados SQLite. Elas são chamadas dentro das funções relacionadas às operações de faturas para garantir que a conexão seja adequadamente gerida.
-
-## Parte 4: Visualizar Fatura sem Modificação (visualizar_faturas)
+## Parte 3: Visualizar Fatura sem Modificação (visualizar_faturas)
 
 Esta parte parece ser uma duplicata da função `visualizar_faturas` com algumas modificações na forma como é chamada. No entanto, a função em si realiza a mesma tarefa de obter e exibir informações sobre uma fatura com base no número da fatura fornecido.
 
-## Parte 5: Menu Interativo (menu_faturas)
-
-Exibe um menu interativo para interagir com as faturas. O utilizador pode escolher entre criar, visualizar, editar, eliminar faturas ou voltar ao menu principal.
