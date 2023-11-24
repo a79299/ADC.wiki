@@ -477,46 +477,38 @@ def visualizar_cliente_menu():
 
 Esta parte do código representa o menu secundário do programa, permitindo ao utilizador interagir com operações relacionadas os eiculos, como criar, visualizar, editar e eliminar. O loop while mantém o programa em execução até que o utilizador escolha a opção "5" para sair.
 
-## Parte 2: Operações de veículos (criar_fatura, visualizar_faturas, editar_fatura, eliminar_fatura)
+## Parte 2: Operações de veículos (adicionar_veiculo, listar_todos_veiculos, listar_carros_cliente, eliminar_veiculo)
 
-Essas funções realizam operações específicas relacionadas a faturas e interagem com a base de dados SQLite. Aqui está uma breve descrição de cada função:
+Essas funções realizam operações específicas relacionadas os veiculos e interagem com a base de dados SQLite. Aqui está uma breve descrição de cada função:
 
-### criar_fatura:
+### adicionar_veiculo:
 
-Cria uma nova fatura para um cliente e veículo específicos.
+Cria um novo veiculo associado a um cliente pelo NIF do mesmo.
 
 - `nif_cliente`: NIF do cliente
-- `matricula`: Matrícula do veículo
-- `descricao_servico`: Descrição do serviço
-- `valor`: Valor da fatura
+- `marca`: Marca do veículo
+- `modelo`: Modelo do veiculo
+- `matricula`: Matricula do veiculo
+- `ano`: Ano de fabrico do veiculo
+- `cor`: Cor do veiculo 
 
-### visualizar_faturas:
+### listar_todos_veiculos:
 
-Visualiza todas as faturas registradas no banco de dados.
+Faz uma lista que apresenta todos os veículos e o seu respetivo proprietário.
 
-### editar_fatura:
+### listar_carros_cliente:
 
-Edita uma fatura existente com base no número da fatura fornecida.
+Faz uma lista de todos os carros de um cliente a partir do seu NIF
 
-- `numero_fatura`: Número da fatura a ser editada
+- `nif_cliente`: NIF do cliente
 
-### eliminar_fatura:
 
-Remove uma fatura com base no número da fatura fornecida.
+### eliminar_veiculo:
 
-- `numero_fatura`: Número da fatura a ser removida
+Elimina um veiculo com base na sua matricula.
 
-## Parte 3: Conexão com a Base de Dados (conectar_banco_dados, fechar_conexao)
+- `matricula`: matricula do carro a ser eliminado
 
-Essas funções são responsáveis por conectar e fechar a conexão com a base de dados SQLite. Elas são chamadas dentro das funções relacionadas às operações de faturas para garantir que a conexão seja adequadamente gerida.
-
-## Parte 4: Visualizar Fatura sem Modificação (visualizar_faturas)
-
-Esta parte parece ser uma duplicata da função `visualizar_faturas` com algumas modificações na forma como é chamada. No entanto, a função em si realiza a mesma tarefa de obter e exibir informações sobre uma fatura com base no número da fatura fornecido.
-
-## Parte 5: Menu Interativo (menu_faturas)
-
-Exibe um menu interativo para interagir com as faturas. O utilizador pode escolher entre criar, visualizar, editar, eliminar faturas ou voltar ao menu principal.
 
 # _**Faturas**_
 
